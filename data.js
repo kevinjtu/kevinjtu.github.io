@@ -1071,43 +1071,43 @@ window.SITE_DATA = {
     {
       "src": "assets/life/life-03.jpg",
       "original_url": "https://lh7-us.googleusercontent.com/sitesv-images-rt/AMxu72tkJ1liKBJR1MVclwsr7L0l66fe79U7zm7NRxanyQpCsCrT5pXqTq12ZraSqD3E4-MkHg6ukhiS9eFC9DxGy_zPJTENB9M3q0EQrhYKxjw21M0-U9B9u5cF8u9kqlOmV2vLUfV9xKVTkjjL2g4BL_5nydcQ-os2HAtTjqDOvHkc1UZ4Xmk3kx22v8Az6f85G3PX2tt25ii8NLQZiP71gBwqnmMrj_2eFYgyfmeSeLM=w1280",
-      "alt": "Cancer Genomics, Multiomics, and Computational Biology conference in Bergamo",
+      "alt": "ACR Computational Biology Conference in Bergamo, Italy",
       "size": "large"
     },
     {
       "src": "assets/life/life-04.jpg",
       "original_url": "https://lh7-us.googleusercontent.com/sitesv-images-rt/AMxu72siOBXNDblSr0yrNVedPhxhf1yh0cLLMF5F-TSkFiubqojDXLKzrtdHM5_INnl1lyOeNRfdyrG04t4zb5UJMTfR5r9m15eYGabXBIvrcu38UuvnlgE41lGxJORwC2rLhTOcycg7wn2zdsAo8sBADN5NBbSu-qvTvhkle44Al6oALOFVn0zep8xTlENxp8mOBTL1F8Cva3iA4KP814vFZVdcnFARdXgiYxSojqiA89k=w1280",
-      "alt": "At the Blue Lagoon, Iceland",
+      "alt": "Anniversary trip to Iceland",
       "size": ""
     },
     {
       "src": "assets/life/life-05.jpg",
       "original_url": "https://lh7-us.googleusercontent.com/sitesv-images-rt/AMxu72uqZZPg-0d2p_xTwmHhi4oB-6OwkDOniCV541KdssTvZvre9PlCsfVOqLdo3qx-EerG7VWazoZRgZkz6YSBZMwHh0Blp4jCnZ8IWztVsRJxKO6bm1pEITC80pqIuiVfnrtynGYC4d0aW6ukcg56qzbTBDtfkmITpm6I5W4T51KRMlVZhcTyid_dNrVjqLZXmR2xPyB9pJFFVVmSV7BF7BvI89FstTEKiVgzooukCwc=w1280",
-      "alt": "Celebrating with friends",
+      "alt": "Markowetz lab saluting our flag",
       "size": ""
     },
     {
       "src": "assets/life/life-06.jpg",
       "original_url": "https://lh7-us.googleusercontent.com/sitesv-images-rt/AMxu72uNKSjtkOjFfp599024zxSmWICejgJ-PLlScHbN_RhGjgovYedNmR4j72CNMF5TAYyWwqHIYXV5M2ZAyhuOpu8xV94sQU5fIkItcF5Gi2ont08azGaDkxFXZWuL2J_sC2yc3rDPgQPaSVQTLQidfdAbdFcyG9Tb3pbq1IOyKb4RI9b2_NHE_MOeSmel2pSjQEOpdx0CVB079aq0lr6ffJRdWNnl1CgN3uURD4zNkzc=w1280",
-      "alt": "Exploring Dublin",
+      "alt": "Staying hydrated in Dublin",
       "size": "tall"
     },
     {
       "src": "assets/life/life-07.jpg",
       "original_url": "https://lh7-us.googleusercontent.com/sitesv-images-rt/AMxu72vge91d7uOOEMrh66_zljCGrZfuRctn9JjF36YgYrp_yYCNkuX4VrwcMYlsfmGDMWaw1emG2x7VY8YujKNBt2GaoexVqzIFNkI8tQezBWHf3vWPVDPNJ0H864cxhHgRY4cobU314vpvsMYk4EcvlaeyiSfvE4S8H3fBDtvKaBk4vR5FNKMLXJrDg_G6W9Lnjy9QqtL3nnXGaZFaQuIK40stXsvPrD5BIRCs73w4=w1280",
-      "alt": "A day out on bicycles",
+      "alt": "A day out on bicycles in Amsterdam",
       "size": ""
     },
     {
       "src": "assets/life/life-08.jpg",
       "original_url": "https://lh7-us.googleusercontent.com/sitesv-images-rt/AMxu72vWV_iOqL8ODcRpZlASiEwi0rfLZrQ0eOQJtIcRNi48y2DYM4tDNAhKnq-bemtjN8Jz2Gm2swOX2gaW3G2o5x0CpCWzlb1nlL_9GoNE-uQko2JlXKMB86SETYt7UHtIieva5p-FhOBKgHy4t010AAi6tgpnsUgoKrvG4BRevqVPmTHLACtzcyo3zXta8tMp0UXJVRVKcUI4QaO8HOW1rkLG4UTnCX45Eih-jKNfJ-Q=w1280",
-      "alt": "Traveling with friends",
+      "alt": "Setting an escape room record in Cambridge, UK (for all the wrong reasons)",
       "size": ""
     },
     {
       "src": "assets/life/life-09.jpg",
       "original_url": "https://lh7-us.googleusercontent.com/sitesv-images-rt/AMxu72vv-8z3GyhNviXEyFSfYbhZ6uz_UKsqJq9URPvgwswMulwL2GsUdiVqMuEwba5apGxGloGkf9wcVrqebUls1oezwktoN121GPltpwX0o3APL7LuFGPBCveHvc8FtCWJR8Ypt9h3YT48zrFXKINXOKQqtKt8DO3mXcweMU5Fc_2rf1KpTLg2daNq7WjMwnqX3ShtIdWZjQuv4RuYxxAUXKlQgJOkbW4HLwyonkP0dSQ=w1280",
-      "alt": "At Taverna El Glop",
+      "alt": "Our favorite restaurant in Barcelona",
       "size": ""
     }
   ]
