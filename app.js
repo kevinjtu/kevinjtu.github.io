@@ -39,8 +39,9 @@
   $('#award-count').textContent=data.awards.length-awardIndexes.length;
   $('#grant-list').innerHTML=awards(data.grants);$('#grant-count').textContent=data.grants.length;
   $('#abstract-list').innerHTML=data.abstracts.map(c => `<li>${markName(c)}</li>`).join('');$('#abstract-count').textContent=data.abstracts.length;
-  $('#news-list').innerHTML=data.news.map(n => `<a class="news-item" href="${esc(n.url)}"><span class="news-meta">${esc(n.source)} · ${esc(n.date)}</span><h4>${esc(n.title)}</h4></a>`).join('');
+  $('#news-list').innerHTML=data.news.map(n => `<a class="news-item" href="${esc(n.url)}"><span class="news-meta">${esc(n.source)} · ${esc(n.date)}</span> <h4>${esc(n.title)}</h4></a>`).join('');
   function renderTalks() {const category=$('#talk-category').value;const talks=data.talks.filter(t => category==='all'||t.group===category);$('#talk-list').innerHTML=talks.map(t => `<article class="talk"><span class="year">${esc(t.year)}</span><p>${markName(t.citation)}</p></article>`).join('');$('#talk-results').textContent=`${talks.length} presentations`;}
+  $('#recent-talks').innerHTML=data.talks.filter(t=>t.group==='national').slice(0,3).map(t=>`<article class="talk"><p>${markName(t.citation)}</p></article>`).join('');
   $('#talk-count').textContent=data.talks.length;$('#talk-category').addEventListener('change',renderTalks);renderTalks();
 
   $('#gallery').innerHTML=data.photos.map((p,i) => `<button type="button" data-photo="${i}"${i>2?' hidden':''} aria-label="Enlarge photo: ${esc(p.alt)}"><img src="${esc(p.src)}" alt="${esc(p.alt)}" loading="lazy" width="400" height="300"><span class="photo-caption">${esc(p.alt)}</span></button>`).join('');
@@ -54,7 +55,7 @@
   $('#next-photo').addEventListener('click', () => showPhoto(photoIndex+1));
   dialog.addEventListener('click', e => {if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();}});
   dialog.addEventListener('keydown', e => {if(e.key==='ArrowLeft'){e.preventDefault();showPhoto(photoIndex-1);}if(e.key==='ArrowRight'){e.preventDefault();showPhoto(photoIndex+1);}});
-  function updateTheme() {const dark=document.documentElement.dataset.theme==='dark';$('#theme-toggle').textContent=dark?'Light appearance':'Dark appearance';$('#theme-toggle').setAttribute('aria-pressed',String(dark));$('meta[name="theme-color"]').content=dark?'#151c21':'#fcfcfb';}
+  function updateTheme() {const dark=document.documentElement.dataset.theme==='dark';$('#theme-toggle').textContent=dark?'Light appearance':'Dark appearance';$('#theme-toggle').setAttribute('aria-pressed',String(dark));$('meta[name="theme-color"]').content=dark?'#181818':'#ffffff';}
   $('#theme-toggle').addEventListener('click', () => {const next=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=next;try{localStorage.setItem('kevin-theme',next);}catch{}updateTheme();});updateTheme();
   $('#copyright-year').textContent=new Date().getFullYear();
 })();

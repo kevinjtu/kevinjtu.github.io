@@ -1,10 +1,10 @@
 # Kevin Tu
 
-Original minimalist portfolio at https://kevinjtu.github.io/.
+Academic portfolio at https://kevinjtu.github.io/.
 
 ## Design
 
-An editorial layout with serif headings, a restrained blue-green accent, thin dividers, generous white space, and system sans-serif body text. The homepage centers Kevin's goals of accessible precision medicine and decarbonizing healthcare and science.
+A compact academic layout inspired by Chelsea Finn’s homepage, with serif typography, teal links, orange section headings, a biography beside the portrait, and simple stacked content sections. The introduction centers Kevin’s goals of accessible precision medicine and decarbonizing healthcare and science.
 
 ## Editing
 

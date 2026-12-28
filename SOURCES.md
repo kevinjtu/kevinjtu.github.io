@@ -2,7 +2,7 @@
 
 Website content: Kevin Tu’s supplied CV (October 2026). Portrait supplied by Kevin Tu. Life photos retrieved from https://www.kevinjtu.com/photos.
 
-Design: original minimalist editorial design created for Kevin Tu in December 2026. The previous reference-based layout has been replaced. All HTML, CSS, and interactive JavaScript in the redesigned site are original.
+Design: adapted at Kevin Tu’s request from the visual layout of Chelsea Finn’s academic homepage (https://ai.stanford.edu/~cbfinn/): centered compact page, serif typography, teal links, orange section headings, and biography beside the portrait. Implementation and personal content are Kevin-specific; no reference-site personal images or text are used.
 
 The redesign uses text-only education and experience records.
 
@@ -39,5 +39,5 @@ Publication titles and links were checked against publisher/PubMed records; acce
 
 ## Fonts
 
-The current design uses Georgia and system sans-serif fonts, without external font requests. The unused Inter asset retained from the previous version is by Rasmus Andersson, distributed under the SIL Open Font License 1.1; see `assets/fonts/OFL.txt`.
+The current design uses system Palatino/Georgia serif fonts, without external font requests. The unused Inter asset retained from the previous version is by Rasmus Andersson, distributed under the SIL Open Font License 1.1; see `assets/fonts/OFL.txt`.
 
