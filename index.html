@@ -1,85 +1,107 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#fafaf9">
-  <meta name="description" content="Kevin Tu is a medical student, researcher, and founder working toward accessible, affordable precision medicine and decarbonized healthcare and science.">
-  <meta property="og:title" content="Kevin Tu">
-  <meta property="og:description" content="Accessible precision medicine. Sustainable healthcare and science.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fcfcfb">
+  <meta name="description" content="Kevin Tu — medical student, cancer researcher, and founder working toward accessible precision medicine and sustainable healthcare and science.">
+  <meta property="og:title" content="Kevin Tu — Medicine, research & sustainability">
+  <meta property="og:description" content="Better medicine. A lighter footprint. Research toward accessible precision medicine and sustainable healthcare and science.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kevinjtu.github.io/">
   <meta property="og:image" content="https://kevinjtu.github.io/assets/portrait.jpg">
-  <title>Kevin Tu</title>
-  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="stylesheet" href="styles.css">
-  <script>try{const t=localStorage.getItem('kevin-theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')}catch{}</script>
+  <link rel="canonical" href="https://kevinjtu.github.io/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css?v=editorial-1">
+  <title>Kevin Tu — Medicine, research & sustainability</title>
+  <script>try{if(localStorage.getItem('kevin-theme')==='dark')document.documentElement.dataset.theme='dark'}catch{}</script>
   <script src="data.js" defer></script>
-  <script src="app.js" defer></script>
+  <script src="app.js?v=editorial-1" defer></script>
 </head>
 <body>
-  <a href="#bio" class="skip-link">Skip to content</a>
-  <nav aria-label="Main navigation" id="navigation">
-    <div class="nav-inner">
-      <a class="nav-name" href="#bio">Kevin Tu</a>
-      <div class="nav-right">
-        <ul id="nav-sections">
-          <li><a class="active" href="#bio">Biography</a></li>
-          <li><a href="#research">Research</a></li>
-          <li><a href="#publications">Publications</a></li>
-          <li><a href="#awards">Awards</a></li>
-          <li><a href="#talks">Talks</a></li>
-          <li><a href="#news">News</a></li>
-          <li><a href="#life">Life</a></li>
-        </ul>
-        <button id="theme-toggle" class="icon-button theme-toggle" aria-label="Light mode (click for dark)"></button>
-        <button id="menu-toggle" class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="nav-sections"><span></span><span></span><span></span></button>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="wordmark" href="#main" aria-label="Kevin Tu, home">Kevin Tu<span aria-hidden="true">.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#research">Research</a><a href="#publications">Publications</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Medicine · Research · Sustainability</p>
+        <h1 id="hero-title">Better medicine.<br><em>A lighter footprint.</em></h1>
+        <p class="hero-intro">I’m Kevin, a medical student, cancer researcher, and founder. I work to make precision medicine more accessible and affordable, and to decarbonize healthcare and science.</p>
+        <div class="text-links"><a href="#publications">Explore my work</a><a href="mailto:kevin.tu@som.umaryland.edu">Get in touch</a></div>
       </div>
-    </div>
-  </nav>
-  <main>
-    <section id="bio" aria-labelledby="name"><div class="section-inner">
-      <div class="bio-layout">
-        <img class="portrait" src="assets/portrait.jpg" alt="Kevin Tu" width="160" height="160" fetchpriority="high">
-        <div class="bio-heading"><h1 id="name">Kevin Tu</h1><p class="tagline">Accessible precision medicine.<br>Sustainable healthcare and science.</p><div class="social-links" data-social></div></div>
+      <figure class="hero-portrait"><img src="assets/portrait.jpg" alt="Kevin Tu" width="240" height="280" fetchpriority="high"><figcaption>Based in Baltimore, Maryland</figcaption></figure>
+    </section>
+
+    <section id="research" class="section-grid" aria-labelledby="research-title">
+      <div class="section-label"><h2 id="research-title">Two connected goals</h2></div>
+      <div class="research-columns">
+        <article><p class="eyebrow">Precision medicine</p><h3>Better treatments,<br> within reach.</h3><p>I study how the tumor microenvironment shapes treatment response, with a focus on biomarkers and therapeutic vulnerabilities in cancer. The goal is to turn complex biology into practical, affordable ways to guide care.</p><a class="text-link topic-link" href="#publications" data-topic="precision">Explore cancer research</a></article>
+        <article><p class="eyebrow">Sustainable science</p><h3>Healthier people.<br> Less waste.</h3><p>Through <a href="https://gosustainabli.com/">Sustainabli</a>, I develop tools to reduce laboratory energy waste. I also work on sustainable research policy and study the health burden of waste incineration in Baltimore.</p><a class="text-link topic-link" href="#publications" data-topic="sustainability">Explore sustainability research</a></article>
       </div>
-      <div class="bio-text">
-        <p>I work at the intersection of cancer research, medicine, and sustainability. <strong>My work is guided by two goals: developing accessible and affordable precision medicines, and decarbonizing our healthcare and science systems.</strong></p>
-        <p>I am a medical student at the <a href="https://www.medschool.umaryland.edu/">University of Maryland School of Medicine</a>, a researcher in neuro-oncology at <a href="https://radonc.duke.edu/research/reitman-lab">Duke University</a>, and a Provost Climate Health Fellow at Johns Hopkins University. Previously, I studied the breast cancer microenvironment as a <a href="#awards">Churchill Scholar</a> at the University of Cambridge. I earned degrees in Physiology and Neurobiology and Economics at the University of Maryland, College Park.</p>
-        <p>My research connects tumor biology and computational analysis to better treatment strategies, from immune biomarkers to therapeutic vulnerabilities in cancer. Alongside this work, I founded <a href="https://gosustainabli.com/">Sustainabli</a> to reduce laboratory energy waste, lead the <a href="https://www.i2sl.org/">International Fume Hood Challenge</a>, and study the health impacts of waste incineration in Baltimore. I also work to improve access to care through telemedicine research and community harm reduction. See my <a href="#publications" data-featured-link>featured publications</a> below.</p>
+    </section>
+
+    <section id="publications" class="section-grid" aria-labelledby="publications-title">
+      <div class="section-label"><h2 id="publications-title">Publications</h2><a class="quiet-link" href="https://scholar.google.com/citations?user=AjwcQlcAAAAJ&amp;hl=en">Google Scholar</a></div>
+      <div class="section-content">
+        <div class="publication-toolbar"><div class="view-switch" role="group" aria-label="Publication selection"><button data-scope="selected" aria-pressed="true">Selected work</button><button data-scope="all" aria-pressed="false">All publications</button></div><span id="publication-count" class="muted small" role="status" aria-live="polite"></span></div>
+        <div class="search-tools">
+          <label class="search-field"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span class="sr-only">Search publications</span><input type="search" id="publication-search" placeholder="Search by title, author, or journal" autocomplete="off"></label>
+          <label class="select-field"><span class="sr-only">Research area</span><select id="publication-topic"><option value="all">All research areas</option><option value="precision">Precision medicine</option><option value="sustainability">Sustainability</option><option value="access">Access to care</option><option value="education">Education</option></select></label>
+        </div>
+        <div id="publication-list"></div>
+        <button id="show-all-publications" class="text-button">Browse all publications</button>
+        <details class="disclosure"><summary>Conference abstracts <span class="count" id="abstract-count"></span></summary><ol class="citation-list" id="abstract-list"></ol></details>
+        <p class="source-note">Manuscripts under review are labeled. Google Scholar provides the latest publication record.</p>
       </div>
-      <div class="subsection"><div class="subsection-header"><span></span><h3>Education</h3><span></span></div><ul class="timeline" id="education-list"></ul></div>
-      <div class="subsection"><div class="subsection-header"><span></span><h3>Research Experience</h3><span></span></div><ul class="timeline" id="experience-list"></ul></div>
-      <div class="subsection"><div class="subsection-header"><span></span><h3>Entrepreneurship &amp; Service</h3><span></span></div><ul class="timeline" id="work-list"></ul></div>
-    </div></section>
-    <section id="research" aria-labelledby="research-title"><div class="section-inner">
-      <h2 id="research-title">Research</h2>
-      <p class="section-intro">I want advances in science to improve health while reducing the resources required to deliver them. My work spans three connected areas:</p>
-      <div class="research-cards">
-        <article class="research-card purple"><span class="research-icon" data-icon="dna"></span><h3>Developing precision medicines</h3><p>Using cancer genomics, tumor microenvironment profiles, and experimental models to identify biomarkers and treatment vulnerabilities. I am especially interested in translating these findings into accessible, affordable approaches for patients with glioblastoma and other cancers.</p><button data-topic="precision">Related publications <span aria-hidden="true">→</span></button></article>
-        <article class="research-card blue"><span class="research-icon" data-icon="health"></span><h3>Improving access to care</h3><p>Studying how telemedicine can improve sepsis care and where social vulnerability limits its use. My work in community harm reduction and science education shares the same aim: making knowledge and effective care more widely available.</p><button data-topic="access">Related publications <span aria-hidden="true">→</span></button></article>
-        <article class="research-card green"><span class="research-icon" data-icon="leaf"></span><h3>Decarbonizing healthcare and science</h3><p>Developing technology and policy to reduce laboratory energy waste, repurposing cancer mutations for green chemistry, and measuring the health burden of waste incineration. Through Sustainabli and I2SL, I turn research into practical tools for sustainable science.</p><button data-topic="sustainability">Related publications <span aria-hidden="true">→</span></button></article>
+    </section>
+
+    <section id="about" class="section-grid" aria-labelledby="about-title">
+      <div class="section-label"><h2 id="about-title">A little background</h2></div>
+      <div class="section-content">
+        <p class="about-lead">I’m interested in making scientific advances useful, accessible, and sustainable.</p>
+        <p>I am a medical student at the <a href="https://www.medschool.umaryland.edu/">University of Maryland School of Medicine</a>. My research has taken me from studying breast cancer at Cambridge as a Churchill Scholar to neuro-oncology at Duke and climate health at Johns Hopkins.</p>
+        <p>Alongside research, I founded <a href="https://gosustainabli.com/">Sustainabli</a> and lead the International Fume Hood Challenge with <a href="https://www.i2sl.org/">I2SL</a>. My work in telemedicine, community harm reduction, and science education reflects the same interest in broadening access to knowledge and care.</p>
+        <h3 class="subheading">Education</h3><div id="education-list" class="record-list"></div>
+        <details class="disclosure"><summary>Research experience <span class="count" id="experience-count"></span></summary><div class="record-list" id="experience-list"></div></details>
+        <details class="disclosure"><summary>Entrepreneurship, teaching & service <span class="count" id="work-count"></span></summary><div class="record-list" id="work-list"></div></details>
       </div>
-    </div></section>
-    <section id="publications" aria-labelledby="publications-title"><div class="section-inner">
-      <div class="section-heading"><h2 id="publications-title">Publications</h2><div class="segmented" role="group" aria-label="Publications view"><button data-view="list" class="active" aria-pressed="true"><span data-icon="list"></span>List</button><button data-view="galaxy" aria-pressed="false"><span data-icon="galaxy"></span>Galaxy</button></div></div>
-      <div id="list-intro"><p class="pub-intro">First and co-first author works are indicated in <strong class="red">red</strong>. For a complete and current list of my publications, please see <a href="https://scholar.google.com/citations?user=AjwcQlcAAAAJ&amp;hl=en">Google Scholar</a>.<span class="note">* = corresponding author. † = equal contribution. Manuscripts under review are labeled separately.</span></p></div>
-      <div class="filter-bar" aria-label="Filter publications"><div class="filter-row" id="publication-filters"></div><div class="filter-row" id="topic-filters"></div></div>
-      <div id="publication-list" aria-live="polite"></div>
-      <div id="galaxy-view" hidden>
-        <div class="galaxy-actions"><button class="pill" id="random-paper"><span data-icon="shuffle"></span> Random</button><button class="pill" id="reset-galaxy"><span data-icon="expand"></span> Reset</button></div>
-        <p class="note galaxy-help">Each dot is a paper, grouped by research area. Drag to explore, scroll to zoom, and click any paper for details. Use Tab and Enter to explore with a keyboard.</p>
-        <div id="galaxy-container"><svg id="galaxy" viewBox="0 0 800 580" role="group" aria-label="Interactive publication galaxy"><g id="galaxy-pan"></g></svg><div class="galaxy-zoom"><button class="icon-button" id="zoom-in" aria-label="Zoom in">+</button><button class="icon-button" id="zoom-out" aria-label="Zoom out">−</button></div></div>
+    </section>
+
+    <section id="awards" class="section-grid" aria-labelledby="awards-title">
+      <div class="section-label"><h2 id="awards-title">Recognition & support</h2></div>
+      <div class="section-content">
+        <div id="selected-awards" class="award-list"></div>
+        <details class="disclosure"><summary>More honors & awards <span class="count" id="award-count"></span></summary><div id="other-awards" class="award-list"></div></details>
+        <details class="disclosure"><summary>Grants & research support <span class="count" id="grant-count"></span></summary><div id="grant-list" class="award-list"></div></details>
+        <details class="disclosure"><summary>Patent application</summary><div class="detail-body"><h3>Fume hood energy usage optimization system</h3><p>Kevin Tu, Telon Yan, Oliver D’Esposito, Ann-Audrey Ezi, Tyler Kiyoshi Colenbrander, and Michael Li.</p><a class="text-link" href="https://patents.google.com/patent/US20250129956A1/en">US20250129956A1 · Published application</a></div></details>
       </div>
-      <details class="abstracts"><summary>Published conference abstracts <span class="chevron"></span></summary><ol id="abstract-list"></ol></details>
-    </div></section>
-    <section id="awards" aria-labelledby="awards-title"><div class="section-inner"><h2 id="awards-title">Awards</h2><div class="award-group"><h3>Selected Honors &amp; Awards</h3><div id="award-list"></div></div><div class="award-group"><h3>Grants &amp; Research Support</h3><div id="grant-list"></div></div><div class="award-group"><h3>Patents &amp; Inventions</h3><div id="patent-list"></div></div></div></section>
-    <section id="talks" aria-labelledby="talks-title"><div class="section-inner"><div class="section-heading"><h2 id="talks-title">Talks and Conferences</h2></div><div class="segmented talk-tabs" role="group" aria-label="Talks category"><button data-talk="national" class="active" aria-pressed="true">National &amp; international</button><button data-talk="local" aria-pressed="false">Local</button><button data-talk="poster" aria-pressed="false">Posters</button></div><div id="talk-list" aria-live="polite"></div></div></section>
-    <section id="news" aria-labelledby="news-title"><div class="section-inner"><div class="section-heading"><h2 id="news-title">News and Media</h2></div><div class="news-carousel" id="news-carousel" aria-label="News articles" tabindex="0"></div><div class="carousel-controls"><button class="icon-button" id="news-prev" aria-label="Scroll news left">←</button><button class="icon-button" id="news-next" aria-label="Scroll news right">→</button></div></div></section>
-    <section id="life" aria-labelledby="life-title"><div class="section-inner"><h2 id="life-title">Life</h2><p class="section-intro">A few favorite people, places, and moments along the way.</p><div class="gallery" id="gallery"></div></div></section>
+    </section>
+
+    <section id="talks" class="section-grid" aria-labelledby="talks-title">
+      <div class="section-label"><h2 id="talks-title">Conversations</h2></div>
+      <div class="section-content">
+        <h3 class="subheading first">In the news</h3><div id="news-list" class="news-list"></div>
+        <details class="disclosure"><summary>Talks & conference presentations <span class="count" id="talk-count"></span></summary><div class="talk-controls"><label for="talk-category">Show</label><select id="talk-category"><option value="all">All presentations</option><option value="national">National & international</option><option value="local">Local talks</option><option value="poster">Posters</option></select><span id="talk-results" class="small muted" role="status"></span></div><div id="talk-list"></div></details>
+      </div>
+    </section>
+
+    <section id="life" class="section-grid" aria-labelledby="life-title">
+      <div class="section-label"><h2 id="life-title">Beyond the work</h2><p class="muted small">People, places, and moments along the way.</p></div>
+      <div class="section-content"><div class="gallery" id="gallery"></div><button class="text-button" id="more-photos" aria-expanded="false" aria-controls="gallery">View all photos</button></div>
+    </section>
+
+    <section id="contact" class="section-grid contact-section" aria-labelledby="contact-title">
+      <div class="section-label"><h2 id="contact-title">Get in touch</h2></div>
+      <div class="section-content"><h3>Good work starts<br>with a conversation.</h3><p>For research, collaboration, or a shared interest.</p><a class="email-link" href="mailto:kevin.tu@som.umaryland.edu">kevin.tu@som.umaryland.edu</a><div class="text-links social-links"><a href="https://scholar.google.com/citations?user=AjwcQlcAAAAJ&amp;hl=en">Google Scholar</a><a href="https://github.com/kevinjtu">GitHub</a><a href="https://www.linkedin.com/in/thekevintu/">LinkedIn</a></div></div>
+    </section>
   </main>
-  <footer><div class="section-inner"><div class="social-links" data-social></div><p>© <span id="copyright-year">2026</span> Kevin Tu</p></div></footer>
-  <dialog id="photo-dialog" aria-label="Photo viewer"><button class="lightbox-close" aria-label="Close photo">×</button><button class="photo-prev" aria-label="Previous photo">‹</button><figure><img id="lightbox-image" alt=""><figcaption id="lightbox-caption"></figcaption></figure><button class="photo-next" aria-label="Next photo">›</button></dialog>
-  <dialog id="paper-dialog" aria-labelledby="paper-dialog-title"><button class="dialog-close" aria-label="Close publication">×</button><div id="paper-dialog-content"></div></dialog>
-  <noscript><div class="noscript">Enable JavaScript to explore the publications, awards, talks, and gallery, or visit <a href="https://scholar.google.com/citations?user=AjwcQlcAAAAJ&amp;hl=en">Google Scholar</a>.</div></noscript>
+  <footer class="site-footer wrap"><span>© <span id="copyright-year">2026</span> Kevin Tu</span><div><button id="theme-toggle" aria-pressed="false">Dark appearance</button><a href="#main">Back to top</a></div></footer>
+  <dialog id="photo-dialog" aria-label="Photo viewer"><div class="photo-toolbar"><span id="photo-position"></span><button id="close-photo" autofocus>Close</button></div><figure><img id="lightbox-image" alt=""><figcaption id="lightbox-caption"></figcaption></figure><div class="photo-controls"><button id="previous-photo">Previous</button><button id="next-photo">Next</button></div></dialog>
+  <noscript><p class="wrap">JavaScript is needed to display the publication index and CV details. You can also explore Kevin’s work on <a href="https://scholar.google.com/citations?user=AjwcQlcAAAAJ&amp;hl=en">Google Scholar</a>.</p></noscript>
 </body>
 </html>

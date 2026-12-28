@@ -2,9 +2,9 @@
 
 Website content: Kevin Tu’s supplied CV (October 2026). Portrait supplied by Kevin Tu. Life photos retrieved from https://www.kevinjtu.com/photos.
 
-Visual and interaction reference: https://www.ayushnoori.com/. This project is a new static HTML/CSS/JavaScript implementation. No original site JavaScript, personal text, or personal images are included.
+Design: original minimalist editorial design created for Kevin Tu in December 2026. The previous reference-based layout has been replaced. All HTML, CSS, and interactive JavaScript in the redesigned site are original.
 
-Institution badges are simple typographic markers, not official university logos.
+The redesign uses text-only education and experience records.
 
 ## Publication figures
 
@@ -39,4 +39,5 @@ Publication titles and links were checked against publisher/PubMed records; acce
 
 ## Fonts
 
-Inter by Rasmus Andersson, distributed under the SIL Open Font License 1.1. See `assets/fonts/OFL.txt`.
+The current design uses Georgia and system sans-serif fonts, without external font requests. The unused Inter asset retained from the previous version is by Rasmus Andersson, distributed under the SIL Open Font License 1.1; see `assets/fonts/OFL.txt`.
+
