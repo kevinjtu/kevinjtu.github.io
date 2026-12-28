@@ -1049,7 +1049,7 @@ window.SITE_DATA = {
     {
       "title": "Baltimore incinerators cause about $100 million in health costs, study says",
       "source": "WYPR / NPR",
-      "date": "July 28, 2025",
+      "date": "July 2025",
       "url": "https://www.wypr.org/wypr-news/2025-07-28/baltimore-incinerators-cause-about-100-million-in-health-costs-study-says",
       "image": "assets/news-2.jpg"
     },
