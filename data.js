@@ -1069,13 +1069,13 @@ window.SITE_DATA = {
   ],
   "photos": [
     {
-      "src": "assets/life/last-day-preclinical.webp",
+      "src": "assets/life/last-day-preclinical-v2.webp",
       "alt": "Last day of preclinical",
-      "size": "tall"
+      "size": ""
     },
     {
-      "src": "assets/life/small-group.webp",
-      "alt": "Small group",
+      "src": "assets/life/small-group-v2.webp",
+      "alt": "Small group shenanigans",
       "size": ""
     },
     {
