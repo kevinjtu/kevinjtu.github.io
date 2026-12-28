@@ -1071,7 +1071,7 @@ window.SITE_DATA = {
     {
       "src": "assets/life/life-03.jpg",
       "original_url": "https://lh7-us.googleusercontent.com/sitesv-images-rt/AMxu72tkJ1liKBJR1MVclwsr7L0l66fe79U7zm7NRxanyQpCsCrT5pXqTq12ZraSqD3E4-MkHg6ukhiS9eFC9DxGy_zPJTENB9M3q0EQrhYKxjw21M0-U9B9u5cF8u9kqlOmV2vLUfV9xKVTkjjL2g4BL_5nydcQ-os2HAtTjqDOvHkc1UZ4Xmk3kx22v8Az6f85G3PX2tt25ii8NLQZiP71gBwqnmMrj_2eFYgyfmeSeLM=w1280",
-      "alt": "ACR Computational Biology Conference in Bergamo, Italy",
+      "alt": "EACR Computational Biology Conference in Bergamo, Italy",
       "size": "large"
     },
     {
@@ -1101,7 +1101,7 @@ window.SITE_DATA = {
     {
       "src": "assets/life/life-08.jpg",
       "original_url": "https://lh7-us.googleusercontent.com/sitesv-images-rt/AMxu72vWV_iOqL8ODcRpZlASiEwi0rfLZrQ0eOQJtIcRNi48y2DYM4tDNAhKnq-bemtjN8Jz2Gm2swOX2gaW3G2o5x0CpCWzlb1nlL_9GoNE-uQko2JlXKMB86SETYt7UHtIieva5p-FhOBKgHy4t010AAi6tgpnsUgoKrvG4BRevqVPmTHLACtzcyo3zXta8tMp0UXJVRVKcUI4QaO8HOW1rkLG4UTnCX45Eih-jKNfJ-Q=w1280",
-      "alt": "Setting an escape room record in Cambridge, UK (for all the wrong reasons)",
+      "alt": "Setting an escape room record (for slowest time) in Cambridge, UK",
       "size": ""
     },
     {
