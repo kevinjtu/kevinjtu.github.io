@@ -1069,6 +1069,16 @@ window.SITE_DATA = {
   ],
   "photos": [
     {
+      "src": "assets/life/last-day-preclinical.webp",
+      "alt": "Last day of preclinical",
+      "size": "tall"
+    },
+    {
+      "src": "assets/life/small-group.webp",
+      "alt": "Small group",
+      "size": ""
+    },
+    {
       "src": "assets/life/life-03.jpg",
       "original_url": "https://lh7-us.googleusercontent.com/sitesv-images-rt/AMxu72tkJ1liKBJR1MVclwsr7L0l66fe79U7zm7NRxanyQpCsCrT5pXqTq12ZraSqD3E4-MkHg6ukhiS9eFC9DxGy_zPJTENB9M3q0EQrhYKxjw21M0-U9B9u5cF8u9kqlOmV2vLUfV9xKVTkjjL2g4BL_5nydcQ-os2HAtTjqDOvHkc1UZ4Xmk3kx22v8Az6f85G3PX2tt25ii8NLQZiP71gBwqnmMrj_2eFYgyfmeSeLM=w1280",
       "alt": "EACR Computational Biology Conference in Bergamo, Italy",
