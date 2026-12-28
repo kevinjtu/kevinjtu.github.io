@@ -1034,6 +1034,12 @@ window.SITE_DATA = {
   ],
   "news": [
     {
+      "title": "Early Registration Opens for the 2027 Fume Hood Challenge",
+      "source": "I2SL",
+      "date": "November 2026",
+      "url": "https://www.i2sl.org/register-challenge"
+    },
+    {
       "title": "Sustainable Research Funding: Why Labs Need Policy Change Now",
       "source": "Lab Manager",
       "date": "October 2025",
@@ -1041,30 +1047,23 @@ window.SITE_DATA = {
       "image": "assets/news-0.jpg"
     },
     {
-      "title": "From Burning Trash to Zero Waste",
-      "source": "Sierra",
-      "date": "August 2025",
-      "url": "https://www.sierraclub.org/sierra/burning-trash-zero-waste"
-    },
-    {
       "title": "Baltimore incinerators cause about $100 million in health costs, study says",
-      "source": "WYPR / NPR",
+      "source": "NPR",
       "date": "July 2025",
       "url": "https://www.wypr.org/wypr-news/2025-07-28/baltimore-incinerators-cause-about-100-million-in-health-costs-study-says",
       "image": "assets/news-2.jpg"
     },
     {
-      "title": "Study: Baltimore incinerators causing nearly $100 million in health damages annually",
-      "source": "WMAR",
-      "date": "July 2025",
-      "url": "https://youtu.be/3LS8UF0B0OA"
+      "title": "Sustainabli Named One of Baltimore’s Most Promising Startups",
+      "source": "Technical.ly",
+      "date": "March 2025",
+      "url": "https://technical.ly/startups/reallist-startups-2025-baltimore/"
     },
     {
-      "title": "Study: Baltimore’s incinerators inflict $100 million in health damage annually",
-      "source": "Postindustrial",
-      "date": "July 2025",
-      "url": "https://postindustrial.com/stories/baltimore-incinerators-create-100-million-dollars-in-health-damage/",
-      "image": "assets/news-4.jpg"
+      "title": "Cancer's Climate Innovation",
+      "source": "University of Cambridge",
+      "date": "April 2024",
+      "url": "https://www.cam.ac.uk/stories/climate-challenge-2024"
     }
   ],
   "photos": [
